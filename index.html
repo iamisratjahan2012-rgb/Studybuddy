@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>StudyBuddy</h1>
+    <p>Your personal study planner</p>
+
+    <h2>Add a Study Task</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter homework">
+    <input type="text" id="subjectInput" placeholder="Enter subject">
+    <input type="date" id="dateInput">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <h2>My Tasks</h2>
+    <p id="taskCount">Tasks remaining: 0</p>
+    <ul id="taskList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
