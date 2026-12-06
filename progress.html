@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy | My Progress</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>StudyBuddy</h2>
+        <p class="tagline">Your personal study space</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="progress.html" class="active">My Progress</a>
+        </nav>
+
+        <p class="sidebar-footer">Small steps, big achievements.</p>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <p class="welcome">YOUR ACHIEVEMENTS</p>
+            <h1>My Progress</h1>
+            <p>Every completed task is a step forward!</p>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining</h3>
+                <p id="remainingTasks">0</p>
+            </div>
+
+        </section>
+
+        <section class="card" style="margin-top: 30px;">
+            <h2>My Completion Progress</h2>
+
+            <h3 id="progressPercentage">0%</h3>
+
+            <div class="progress-background">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="progressMessage">
+                Start completing your tasks to see your progress!
+            </p>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

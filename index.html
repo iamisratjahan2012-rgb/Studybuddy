@@ -4,26 +4,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudyBuddy</title>
+    <title>StudyBuddy | Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>StudyBuddy</h1>
-    <p>Your personal study planner</p>
+<div class="container">
 
-    <h2>Add a Study Task</h2>
+    <aside class="sidebar">
+        <h2>StudyBuddy</h2>
+        <p class="tagline">Your personal study space</p>
 
-    <input type="text" id="taskInput" placeholder="Enter homework">
-    <input type="text" id="subjectInput" placeholder="Enter subject">
-    <input type="date" id="dateInput">
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="progress.html">My Progress</a>
+        </nav>
 
-    <button onclick="addTask()">Add Task</button>
+        <p class="sidebar-footer">Small steps, big achievements.</p>
+    </aside>
 
-    <h2>My Tasks</h2>
-    <p id="taskCount">Tasks remaining: 0</p>
-    <ul id="taskList"></ul>
+    <main class="main-content">
+        <header>
+            <p class="welcome">YOUR STUDY SPACE</p>
+            <h1>Welcome back!</h1>
+            <p>Ready to make today productive?</p>
+        </header>
 
-    <script src="script.js"></script>
+        <section class="cards">
+            <div class="card">
+                <h3>My Tasks</h3>
+                <p>Stay organised and keep track of homework.</p>
+                <a href="tasks.html">View tasks →</a>
+            </div>
+
+            <div class="card">
+                <h3>Timetable</h3>
+                <p>Plan your study sessions and subjects.</p>
+                <a href="timetable.html">View timetable →</a>
+            </div>
+
+            <div class="card">
+                <h3>My Progress</h3>
+                <p>See how far you've come.</p>
+                <a href="progress.html">View progress →</a>
+            </div>
+        </section>
+
+        <section class="quote">
+            <h2>A little progress every day adds up.</h2>
+            <p>Stay focused. You've got this!</p>
+        </section>
+    </main>
+
+</div>
+
 </body>
 </html>
+
+

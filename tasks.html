@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy | My Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>StudyBuddy</h2>
+        <p class="tagline">Your personal study space</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tasks.html" class="active">My Tasks</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="progress.html">My Progress</a>
+        </nav>
+
+        <p class="sidebar-footer">Small steps, big achievements.</p>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <p class="welcome">STAY ORGANISED</p>
+            <h1>My Tasks</h1>
+            <p>Keep track of all your homework and assignments.</p>
+        </header>
+
+        <section class="card task-form">
+            <h3>Add a New Task</h3>
+
+            <form id="taskForm">
+                <label>Homework task</label>
+                <input type="text" id="taskInput"
+                    placeholder="Enter your homework..." required>
+
+                <label>Subject</label>
+                <select id="subjectInput" required>
+                    <option value="">Choose a subject</option>
+                    <option>Mathematics</option>
+                    <option>English</option>
+                    <option>Science</option>
+                    <option>Computer Science</option>
+                    <option>Business</option>
+                    <option>Arabic</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Due date</label>
+                <input type="date" id="dateInput" required>
+
+                <button type="submit">+ Add Task</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <h2>My Homework</h2>
+            <p id="taskCount">Tasks remaining: 0</p>
+            <div id="taskList"></div>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
